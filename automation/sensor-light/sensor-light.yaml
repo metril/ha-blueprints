@@ -1471,7 +1471,6 @@ blueprint:
 
 # If motion sensor turns ON again within the time delay, it will restart the script.
 mode: restart
-max_exceeded: silent
 
 variables:
   motion_trigger: !input motion_trigger

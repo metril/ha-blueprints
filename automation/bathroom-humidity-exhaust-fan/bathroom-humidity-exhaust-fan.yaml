@@ -791,7 +791,6 @@ blueprint:
               unit_of_measurement: minutes
 
 mode: restart
-max_exceeded: silent
 
 variables:
   trigger: !input trigger
