@@ -81,7 +81,7 @@ blueprint:
       default: []
       selector:
         condition: {}
-  source_url: https://github.com/metril/ha-blueprints/blob/main/automation/camera-ai-notification/camera-ai-notification.yaml
+  source_url: https://github.com/metril/ha-blueprints/blob/main/automation/camera-ai-notification.yaml
 trigger:
   platform: state
   entity_id: !input motion_sensor

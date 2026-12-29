@@ -2,7 +2,7 @@ blueprint:
   name: "Z-Wave JS Scene Controller Zooz Zen37 800LR"
   description: Create automations for the Zooz Zen37 800LR 4 button scene controller using the Z-WAVE JS integration.
   domain: automation
-  source_url: https://github.com/metril/ha-blueprints/blob/main/automation/zooz-zen37-controller/zooz-zen37-controller.yaml
+  source_url: https://github.com/metril/ha-blueprints/blob/main/automation/zooz-zen37-controller.yaml
   input:
     zen37lr:
       name: Zooz ZEN37 wall remote

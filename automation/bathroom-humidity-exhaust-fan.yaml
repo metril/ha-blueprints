@@ -60,7 +60,7 @@ blueprint:
 
     Required = *
   domain: automation
-  source_url: https://github.com/metril/ha-blueprints/blob/main/automation/bathroom-humidity-exhaust-fan/bathroom-humidity-exhaust-fan.yaml
+  source_url: https://github.com/metril/ha-blueprints/blob/main/automation/bathroom-humidity-exhaust-fan.yaml
   input:
     trigger_settings:
       name: "Auto Triggers *"

@@ -24,7 +24,7 @@ blueprint:
       - Configure multiple cameras in one automation. 
 
   domain: automation
-  source_url: https://github.com/metril/ha-blueprints/blob/main/automation/frigate-notifications/frigate-notifications.yaml
+  source_url: https://github.com/metril/ha-blueprints/blob/main/automation/frigate-notifications.yaml
   input:
     camera:
       name: Frigate Cameras

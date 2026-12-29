@@ -63,7 +63,7 @@ blueprint:
 
     Required = *
   domain: automation
-  source_url: https://github.com/metril/ha-blueprints/blob/main/automation/sensor-light/sensor-light.yaml
+  source_url: https://github.com/metril/ha-blueprints/blob/main/automation/sensor-light.yaml
   input:
     trigger:
       name: "Trigger *"

@@ -200,7 +200,7 @@ blueprint:
       default: []
       selector:
         action: {}
-  source_url: https://github.com/metril/ha-blueprints/blob/main/automation/aqara-magic-cube/aqara-magic-cube.yaml
+  source_url: https://github.com/metril/ha-blueprints/blob/main/automation/aqara-magic-cube.yaml
 mode: queued
 max: 5
 max_exceeded: silent

@@ -2,7 +2,7 @@ blueprint:
   name: Ring Keypad Automations
   description: Automations to use the Ring Keypad with an Alarm Panel integration.
   domain: automation
-  source_url: https://github.com/metril/ha-blueprints/blob/main/automation/ring-keypad/ring-keypad.yaml
+  source_url: https://github.com/metril/ha-blueprints/blob/main/automation/ring-keypad.yaml
   input:
     keypad:
       name: Keypad Device

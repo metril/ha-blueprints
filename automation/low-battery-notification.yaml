@@ -47,7 +47,7 @@ blueprint:
         the names of sensors being low on battery.
       selector:
         action: {}
-  source_url: https://github.com/metril/ha-blueprints/blob/main/automation/low-battery-notification/low-battery-notification.yaml
+  source_url: https://github.com/metril/ha-blueprints/blob/main/automation/low-battery-notification.yaml
 variables:
   day: !input 'day'
   threshold: !input 'threshold'
